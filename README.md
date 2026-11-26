@@ -1,8 +1,8 @@
 # Last Text at One Percent
 
-[![make.fun](https://make.fun/badge/u-azazex-last-text-at-one-percent-ba9fc876/entry)](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876)
-[![make.fun](https://make.fun/badge/u-azazex-last-text-at-one-percent-ba9fc876/build)](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876)
-[![make.fun](https://make.fun/badge/u-azazex-last-text-at-one-percent-ba9fc876/verified)](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876)
+[![make.fun · u-azazex-last-text-at-one-percent-ba9fc876](https://make.fun/badge/u-azazex-last-text-at-one-percent-ba9fc876.svg)](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-last-text-at-one-percent-ba9fc876)
+[![rank](https://make.fun/badge/u-azazex-last-text-at-one-percent-ba9fc876/masoplek1011/u-azazex-last-text-at-one-percent-ba9fc876/rank.svg)](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-last-text-at-one-percent-ba9fc876)
+[![reward](https://make.fun/badge/u-azazex-last-text-at-one-percent-ba9fc876/masoplek1011/u-azazex-last-text-at-one-percent-ba9fc876/reward.svg)](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-last-text-at-one-percent-ba9fc876)
 
 A deterministic entry for the make.fun bounty
 [Last Text at One Percent](https://make.fun/bounty/u-azazex-last-text-at-one-percent-ba9fc876):
