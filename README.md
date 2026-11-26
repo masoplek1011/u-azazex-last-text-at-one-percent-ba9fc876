@@ -10,13 +10,14 @@ the funniest final text message a dying phone sends at 1% battery.
 
 ## The entry
 
-> I could've survived if you'd closed that one tab. You know the one.
+> I could've survived if you'd closed that one tab. The one titled 'how to fake your own death.'
 
 The phone doesn't beg for a charger or deliver a generic low-battery warning.
-It dies blaming you — for the one tab you never closed. The accusation lands
-because everyone has that tab: the one eating the battery, the one you meant
-to close weeks ago. Short, specific, and in the phone's own voice, right up
-to the last percent.
+It dies blaming you — for the one tab you never closed, and it names the tab:
+a how-to on faking your own death. The accusation lands because everyone
+has that tab: the one eating the battery, the one you meant to close weeks
+ago. Short, specific, and in the phone's own voice, right up to the last
+percent.
 
 ## How it works
 

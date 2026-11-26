@@ -2,7 +2,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const TEXT =
-  "I could've survived if you'd closed that one tab. You know the one.";
+  "I could've survived if you'd closed that one tab. The one titled 'how to fake your own death.'";
 
 function validate(text: string): void {
   const length = [...text].length;
